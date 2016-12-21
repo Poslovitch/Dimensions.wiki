@@ -1,6 +1,8 @@
 Climate is **only used to generate** the Dimension. It helps to define what biomes can be placed next to an other.  
 I quite improved this enumeration to allow "temperature" plugins to work correctly in a Dimension.
 
+# List
+
 Temperature is given in °C ; Humidity in percentage (0 = very very dry, 100 = near Amazonia).
 
 * **WASTELAND** : 50°C, 0%
@@ -15,3 +17,8 @@ Temperature is given in °C ; Humidity in percentage (0 = very very dry, 100 = n
 * **BOREAL** : 0°C, 25%
 * **TUNDRA** : -5°C, 20%
 * **ICY** : -10°C, 30%
+
+# API
+
+* `getTemperature()` returns the Climate's temperature
+* `getHumidity()` returns the Climate's humidity
