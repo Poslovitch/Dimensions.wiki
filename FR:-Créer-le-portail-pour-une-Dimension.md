@@ -14,7 +14,7 @@ Ce type de Portail est très intéressant : il vous permet de créer un portail 
 Excepté le bloc du portail en lui même (nether ou end), beaucoup de paramètres s'offrent à vous, comme la forme, la taille, la méthode d'activation...
 
 Voyez plutôt :  
-`new PortalBuild(PortalType type, PortalPattern pattern, boolean requireIgnition, ItemStack neededItemToActivate)`
+`new PortalBuild(PortalType type, PortalPattern pattern, boolean requireIgnition, ItemStack neededItemToActivate, boolean consumeItem)`
 
 ### PortalPattern : définir la forme et la taille du portail
 
@@ -51,7 +51,11 @@ Peut être cumulé avec `neededItemToActivate`.
 ### neededItemToActivate
 
 Définit un item qui devra être dans les mains du joueur lorsque celui-ci allume le Portail en cliquant sur le bloc d'activation.  
-Peut être cumulé avec `requireIgnition` 
+Peut être cumulé avec `requireIgnition`
+
+### consumeItem
+
+Définit si l'item requis pour l'activation sera consumé ou non.
 
 ## PortalItem
 
